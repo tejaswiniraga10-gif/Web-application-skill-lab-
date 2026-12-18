@@ -1,0 +1,6 @@
+{
+  "name": "Riddlewright",
+  "description": "A daily riddle and brain teaser challenge with progressive hints, streak tracking, archive play, and puzzle scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
